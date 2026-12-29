@@ -1,0 +1,9 @@
+[Flatpak Ref]
+Name=net.meta_thinking.cdx
+Branch=master
+Title=cdx
+IsRuntime=false
+Url=https://meta-thinking.github.io/flatpak/repo
+SuggestRemoteName=cloud-drive-x
+GPGKey=mDMEazLLQRYJKwYBBAHaRw8BAQdAkmLLGHz9ShXN2gjXoEWVHFoMpeLB+c/aUmkcdt8446+0F0Nsb3VkLURyaXZlLVggZG93bmxvYWRziK8EExYKAFcWIQS/EnF4qOo0fjtWr5yqksLWppgaswUCazLLQRsUgAAAAAAEAA5tYW51MiwyLjUrMS4xMiwwLDMCGwMFCwkIBwICIgIGFQoJCAsCBBYCAwECHgcCF4AACgkQqpLC1qaYGrNQoQD/Y2rzEBAXJbfZ4M3y5r8Nh1v5lWU+BHZF7VtCk9EmGlQBAOrTGFtPgajLZehEedYPZC1PCg9yPS7oYZnGON95XvoI
+RuntimeRepo=https://flathub.org/repo/flathub.flatpakrepo
